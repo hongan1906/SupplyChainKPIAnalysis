@@ -1,0 +1,6 @@
+movement_status,components,stock_value
+Slow-moving (excess risk),17,869788.74
+Normal,25,484042.37
+Fast-moving (stockout risk),15,193213.17000000004
+Shortage / missing opening stock,2,0.0
+Demand without receipts (check data),1,0.0

@@ -1,0 +1,5 @@
+supply_chain.db
+__pycache__/
+.ipynb_checkpoints/
+~$*.xlsx
+~$*.docx
